@@ -1,0 +1,16 @@
+services:
+  ml-gpu:
+    build: .
+    container_name: audio-project
+    gpus: all
+
+    ports:
+      - "8000:8000"
+
+    volumes:
+      - ./:/workspace
+      - ./models/:/workspace/models/
+      - ./database/:/workspace/database/
+      - ./processed_output/:/workspace/processed_output/
+
+    working_dir: /workspace

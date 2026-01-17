@@ -1,0 +1,5 @@
+models/
+database/
+processed_output/
+
+.env
